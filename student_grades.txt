@@ -1,0 +1,3 @@
+name|student_id|test1|test2|test3|average|grade
+alex|21548|98.00|89.00|80.00|89.00|B
+angel|123456|80.00|80.00|80.00|80.00|B
